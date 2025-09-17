@@ -1,0 +1,348 @@
+
+*::selection {
+    color: #fff;
+    background-color: #000;
+}
+
+body {
+    background-color: #F9F5F6;
+    font-family: "Montserrat";
+}
+
+h1, h2, h3, h4, h6 {
+    font-family: Cinzel;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+p {
+    margin-bottom: 7px;
+}
+
+strong {
+    font-weight: 600;
+}
+
+img, video {
+    width: 100%;
+    vertical-align: middle;
+}
+
+/* Target the specific number input and hide the spin buttons */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* For Firefox, you may need this additional CSS rule */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+button {
+    border: none;
+    outline: none;
+    white-space: nowrap;
+    width: fit-content;
+    transition: opacity .2s ease-in-out;
+}
+
+button:hover {
+    opacity: .9;
+}
+
+button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+section {
+    position: relative;
+    z-index: 1;
+}
+
+.w-screen {
+    width: 100vw;
+}
+
+.max-w-full {
+    max-width: 100%;
+}
+
+.w-full {
+    width: 100%;
+}
+
+.w-80 {
+    width: 80%;
+}
+
+.w-90 {
+    width: 90%;
+}
+
+.w-fit {
+    width: fit-content;
+}
+
+.h-fit {
+    height: fit-content;
+}
+
+.h-full {
+    height: 100%;
+}
+
+.h-screen {
+    height: 100vh;
+}
+
+.underline {
+    text-decoration: underline;
+}
+
+/* Toast */
+.customToast {
+    padding: 14px;
+    position: fixed;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0 5px;
+    left: 50%;
+    top: -200%;
+    min-width: 200px;
+    border-radius: 7px;
+    max-width: 350px;
+    font-weight: 500;
+    z-index: 1056;
+    transform: translateX(-50%);
+    transition: top .3s ease-in-out;
+}
+
+.customToast .icon_wrapper > * {
+    display: none;
+    color: #fff;
+}
+
+.customToast .content_wrapper {
+    position: relative;
+    font-size: 14px;
+}
+
+.customToast::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    width: 100%;
+    background-color: #fff;
+    transition: width 3s ease-in-out;
+}
+
+.customToast.active::after {
+    width: 0;
+}
+
+.customToast.active {
+    top: 30px;
+}
+
+.customToast.error {
+    color: #E6E6FA;
+    background-color: #E23E32;
+}
+
+.customToast.active.error .icon_wrapper .error,
+.customToast.active.success .icon_wrapper .success,
+.customToast.active.warning .icon_wrapper .warning {
+    display: block;
+}
+
+.customToast.success {
+    color: #E6E6FA;
+    background-color: #53B42D;
+}
+
+.customToast.warning {
+    color: #fff;
+    background-color: #EDBA42;
+}
+
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background-color: rgba(0, 0, 0, 0.478);
+}
+
+.form-check-input:checked {
+    background-color: black;
+    border-color: black;
+}
+
+.navbar {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.nav-title {
+    color: #ffff;
+}
+
+.nav-title h1 {
+    font-family: Cinzel;
+    color: #fff;
+    z-index: 2;
+}
+
+.login-wrapper {
+    background-color: #ffff;
+    width: 50%;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.switch-wrapper {
+    display: flex;
+    gap: 10px;
+}
+
+.switch-wrapper p {
+    font-size: medium;
+}
+
+.primary-button {
+    background-color: black;
+    color: #ffff;
+}
+
+.primary-button:hover {
+    background-color: rgba(0, 0, 0, 0.773);
+    color: white;
+}
+
+.signup-content {
+    margin: 10px 0 10px 0;
+}
+
+.signup-content a {
+    color: black;
+}
+
+.login-content a {
+    color: black;
+}
+
+.login-content {
+    margin: 10px 0 10px 0;
+}
+
+.signup-wrapper {
+    background-color: #ffff;
+    width: 50%;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.hidden-form {
+    display: none;
+}
+
+body:not(.index) header {
+    background-color: #FFF;
+    color: #000;
+}
+
+.row {
+    row-gap: 40px;
+}
+
+label.form-label {
+    font-size: 14px;
+    margin: 0;
+}
+
+.edit_icon {
+    position: absolute;
+    z-index: 2;
+    right: 10px;
+    top: 10px;
+    border-radius: 50%;
+    padding: 4px;
+    color: var(--dark_color);
+    display: grid;
+    place-items: center;
+    border: 1px solid #fff;
+    background-color: #000;
+}
+
+.edit_icon svg {
+    color: #fff;
+    width: 15px;
+    height: 15px;
+}
+
+.img_wrapper {
+    max-height: 250px;
+    overflow: hidden;
+}
+
+textarea {
+    resize: none;
+}
+
+.card.best_card {
+    position: relative;
+    border: 2px solid gold;
+}
+
+.best_icon {
+    display: none;
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    max-width: 50px;
+}
+
+.card.best_card .best_icon {
+    display: block;
+}
+
+header .end a[href="/seller/"],
+header .end a[href="/buyer/"] {
+    border: 2px solid #fff;
+    padding: 4px;
+    border-radius: 6px;
+}
+
+main.form_wrapper {
+    width: 100%;
+    max-width: 500px;    
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #0000004d;
+    margin: 100px auto;
+    background-color: #fff;
+}
+
+table th,
+table td {
+    text-align: center;
+    vertical-align: middle;
+    padding: 10px !important;
+}
+
+header .last a { 
+    text-decoration: underline;    
+}
